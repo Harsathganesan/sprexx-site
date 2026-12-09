@@ -13,7 +13,11 @@ export function AboutSection({ asPage = false }) {
       <div className="container about-grid">
         <div className="about-copy">
           <p className="eyebrow">Precision Engineering</p>
-          {asPage ? <h1>About SPREXX</h1> : <h2>About SPREXX</h2>}
+          {asPage ? (
+            <h1>About SPRE<span className="x-blue">X</span><span className="x-pink">X</span></h1>
+          ) : (
+            <h2>About SPRE<span className="x-blue">X</span><span className="x-pink">X</span></h2>
+          )}
           <p className="lead">
             SPREXX Manufacturing is a precision engineering company based in Chennai, Tamil Nadu.
             We manufacture drill bushes and jig bushes, including plain, headed, slip fixed,

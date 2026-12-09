@@ -49,16 +49,16 @@ export function ContactSection({ asPage = false }) {
         </div>
         <form onSubmit={sendWhatsApp} className="card form contact-form-card">
           <div className="form-row">
-            <label>Name<input required placeholder="Your name" value={f.name} onChange={set("name")} /></label>
-            <label>Company<input placeholder="Company name" value={f.company} onChange={set("company")} /></label>
+            <label>Name<input required value={f.name} onChange={set("name")} /></label>
+            <label>Company<input value={f.company} onChange={set("company")} /></label>
           </div>
           <div className="form-row">
-            <label>Phone<input required placeholder="+91 00000 00000" value={f.phone} onChange={set("phone")} /></label>
-            <label>Email<input type="email" placeholder="you@company.com" value={f.email} onChange={set("email")} /></label>
+            <label>Phone<input required value={f.phone} onChange={set("phone")} /></label>
+            <label>Email<input type="email" value={f.email} onChange={set("email")} /></label>
           </div>
           <label>
             What do you need? (type, size, quantity, material)
-            <textarea rows="4" required placeholder="Mention bush type, ID/OD/Length, quantity..." value={f.message} onChange={set("message")} />
+            <textarea rows="4" required value={f.message} onChange={set("message")} />
           </label>
           <div className="btn-row">
             <button className="btn" type="submit">Send on WhatsApp</button>

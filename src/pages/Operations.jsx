@@ -1,35 +1,35 @@
 import Seo from "../components/Seo.jsx";
 
 const OPERATIONS = [
-  {
-    title: "Turning",
-    text: "Precision CNC and conventional turning for bushes, pins, sleeves, and custom cylindrical parts.",
-  },
-  {
-    title: "Milling",
-    text: "Accurate milling for keyways, wrench flats, slots, and custom fixture features.",
-  },
-  {
-    title: "Honing",
-    text: "Precision internal bore honing for mirror finish, exact roundness, and tight tolerances.",
-  },
-  {
-    title: "Cylindrical Grinding",
-    text: "Finish OD and ID cylindrical grinding for tight concentricity and press-fit accuracy.",
-  },
+  "Turning",
+  "Milling",
+  "Honing",
+  "Cylindrical Grinding",
+];
+
+const OP_IMAGES = [
+  { src: "/images/operations/op-grinding.jpg", alt: "Cylindrical grinding operation" },
+  { src: "/images/operations/op-honing.jpg", alt: "Precision honing operation" },
+  { src: "/images/operations/op-turning.jpg", alt: "CNC turning operation" },
 ];
 
 export function OperationsSection({ asPage = false }) {
   return (
     <section id="operations" className="section alt reveal">
-      <div className="container">
-        {asPage ? <h1>Our Operations</h1> : <h2>Our Operations</h2>}
-        <p className="muted">We are specialist in Operations including:</p>
-        <div className="grid grid-4">
-          {OPERATIONS.map((op) => (
-            <div key={op.title} className="card op-card">
-              <h3>{op.title}</h3>
-              <p>{op.text}</p>
+      <div className="container op-grid">
+        <div>
+          {asPage ? <h1>Our Operations</h1> : <h2>Our Operations</h2>}
+          <p className="muted">We are specialist in Operations including:</p>
+          <ul className="ticks op-list">
+            {OPERATIONS.map((op) => (
+              <li key={op}>{op}</li>
+            ))}
+          </ul>
+        </div>
+        <div className="op-gallery">
+          {OP_IMAGES.map((img) => (
+            <div key={img.src} className="op-photo-wrap">
+              <img className="op-photo" src={img.src} alt={img.alt} loading="lazy" />
             </div>
           ))}
         </div>
