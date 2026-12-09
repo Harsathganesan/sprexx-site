@@ -29,7 +29,7 @@ export function OperationsSection({ asPage = false }) {
         <div className="op-gallery">
           {OP_IMAGES.map((img) => (
             <div key={img.src} className="op-photo-wrap">
-              <img className="op-photo" src={img.src} alt={img.alt} loading="lazy" />
+              <img className="op-photo" src={img.src} alt={img.alt} />
             </div>
           ))}
         </div>

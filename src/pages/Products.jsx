@@ -12,7 +12,7 @@ export function ProductsSection({ asPage = false }) {
           {BUSHING_PRODUCTS.map((p) => (
             <Link key={p.slug} to={`/products/${p.slug}`} className="card product-card">
               <div className="product-card-media">
-                <img className="product-card-img" src={p.image} alt={p.name} loading="lazy" />
+                <img className="product-card-img" src={p.image} alt={p.name} />
               </div>
               <div className="product-card-body">
                 <h3>{p.name}</h3>
@@ -27,7 +27,7 @@ export function ProductsSection({ asPage = false }) {
           {PIN_PRODUCTS.map((p) => (
             <Link key={p.slug} to={`/products/${p.slug}`} className="card product-card">
               <div className="product-card-media">
-                <img className="product-card-img" src={p.image} alt={p.name} loading="lazy" />
+                <img className="product-card-img" src={p.image} alt={p.name} />
               </div>
               <div className="product-card-body">
                 <h3>{p.name}</h3>
@@ -38,11 +38,11 @@ export function ProductsSection({ asPage = false }) {
         </div>
 
         <p className="muted section-subhead">GRINDING &amp; HONING JOB WORKS</p>
-        <div className="grid grid-4">
+        <div className="grid grid-4 job-work-grid">
           {JOB_WORK_PRODUCTS.map((p) => (
             <Link key={p.slug} to={`/products/${p.slug}`} className="card product-card">
               <div className="product-card-media">
-                <img className="product-card-img" src={p.image} alt={p.name} loading="lazy" />
+                <img className="product-card-img" src={p.image} alt={p.name} />
               </div>
               <div className="product-card-body">
                 <h3>{p.name}</h3>

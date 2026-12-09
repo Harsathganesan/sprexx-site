@@ -31,7 +31,7 @@ export const BUSHING_PRODUCTS = [
   {
     slug: "plain-bushes",
     name: "Plain Bushes",
-    image: "/images/plain-bushes.png",
+    image: "/images/plain-bushes.jpg",
     short: "Headless cylindrical bushes pressed directly into the jig plate for flush, permanent guidance.",
     body:
       "Plain (headless) bushes are installed with an interference fit into a reamed hole in the jig or fixture plate, sitting flush with the surface where space above the plate is limited.",
