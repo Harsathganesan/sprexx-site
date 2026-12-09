@@ -1,7 +1,7 @@
 import { useState, useEffect } from "react";
 import Seo from "../components/Seo.jsx";
 
-const CAPABILITY_CHARTS = Array.from({ length: 12 }, (_, i) => ({
+const CAPABILITY_CHARTS = Array.from({ length: 9 }, (_, i) => ({
   id: i + 1,
   src: `/images/capabilities/cap-${i + 1}.jpg`,
   alt: `SPREXX Manufacturing capability specification chart ${i + 1}`,
@@ -26,7 +26,8 @@ export function CapabilitiesSection({ asPage = false }) {
     <>
       <section id="capabilities" className="section alt reveal">
         <div className="container">
-          {asPage ? <h1>Our Capabilities</h1> : <h2>Our Capabilities</h2>}
+          {asPage ? <h1>Capabilities</h1> : <h2>Capabilities</h2>}
+          <p className="muted section-subhead first-subhead">Drill Bushings Dimension Catalogue</p>
           <div className="grid grid-4">
             {CAPABILITY_CHARTS.map((chart) => (
               <div

@@ -203,8 +203,8 @@ a.card:hover { transform: translateY(-4px); border-color: var(--blue); box-shado
 .cap-card { cursor: pointer; transition: transform 0.15s, border-color 0.2s, box-shadow 0.2s; }
 .cap-card:hover { transform: translateY(-3px); border-color: var(--pink); box-shadow: 0 0 22px rgba(255, 47, 168, 0.45); }
 .cap-card:hover .more { color: var(--pink); }
-.cap-card-media { aspect-ratio: 1 / 1; background: #fff; }
-.cap-card-img { object-fit: cover; object-position: top; }
+.cap-card-media { aspect-ratio: 3 / 4; background: #fff; }
+.cap-card-img { object-fit: contain; object-position: center; }
 .cap-card-body { justify-content: flex-end; }
 
 .lightbox {

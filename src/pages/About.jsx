@@ -24,8 +24,8 @@ export function AboutSection({ asPage = false }) {
             bullet nose, standard, and customized bushes made to customer drawings.
           </p>
           <p className="muted">
-            We serve tooling manufacturers, automotive component makers, jig and fixture builders and
-            industrial engineering companies across Chennai and India.
+            We serve tooling manufacturers, automotive component makers, jig and fixture builders,
+            and industrial engineering companies across India and all over the world.
           </p>
         </div>
         <div className="about-pillars">

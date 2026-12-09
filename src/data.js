@@ -5,7 +5,7 @@ export const COMPANY = {
   // TODO: replace these placeholders with real details before launch
   phone: "+91 81482 79159",
   whatsapp: "918148279159",
-  email: "sales@your-domain.com",
+  email: "sales@sprexx.com",
   address: "No: 5, 9th Street, Kamaraj Nagar, Avadi - 600071",
   gst: "GSTIN: to be added",
 };
