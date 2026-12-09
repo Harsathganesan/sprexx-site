@@ -133,16 +133,19 @@ a.card:hover { transform: translateY(-4px); border-color: var(--blue); box-shado
 #quality .ticks li:hover { transform: translateY(-3px); border-color: var(--pink); box-shadow: 0 0 18px rgba(255, 47, 168, 0.3); }
 #quality .ticks li::before { left: 18px; top: 20px; color: var(--pink); }
 
-.contact-grid { display: grid; grid-template-columns: 0.95fr 1.25fr; gap: 36px; align-items: start; }
-.contact-info h1, .contact-info h2 { margin: 0 0 8px; }
-.contact-intro { margin: 0 0 20px; font-size: 0.96rem; }
-.contact-cards { display: grid; gap: 12px; }
-.contact-item { background: var(--panel); border: 1px solid var(--line); border-radius: 10px; padding: 14px 16px; }
+.contact-header { margin-bottom: 24px; }
+.contact-header h1, .contact-header h2 { margin: 0 0 8px; }
+.contact-intro { margin: 0; font-size: 0.96rem; }
+.contact-grid { display: grid; grid-template-columns: 0.95fr 1.25fr; gap: 36px; align-items: stretch; }
+.contact-cards { display: grid; grid-template-rows: repeat(4, 1fr); gap: 12px; }
+.contact-item { background: var(--panel); border: 1px solid var(--line); border-radius: 10px; padding: 14px 18px; display: flex; flex-direction: column; justify-content: center; }
 .contact-label { display: block; font-size: 0.75rem; text-transform: uppercase; letter-spacing: 0.12em; color: var(--blue); font-weight: 600; margin-bottom: 4px; }
 .contact-item p { margin: 0; font-size: 0.95rem; }
 .contact-item a:hover { color: var(--blue); }
-.contact-form-card { padding: 26px; }
-.form { display: grid; gap: 14px; }
+.contact-form-card { padding: 26px; display: flex; flex-direction: column; }
+.form { display: flex; flex-direction: column; gap: 14px; }
+.form-grow { flex: 1; display: flex !important; flex-direction: column; }
+.form-grow textarea { flex: 1; min-height: 110px; }
 .form-row { display: grid; grid-template-columns: 1fr 1fr; gap: 14px; }
 .form label { display: grid; gap: 6px; font-size: 0.88rem; color: var(--muted); }
 .form input, .form textarea { background: var(--bg-2); border: 1px solid var(--line); color: var(--text); padding: 11px 12px; border-radius: 8px; font: inherit; width: 100%; }
