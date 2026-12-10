@@ -142,7 +142,7 @@ img { max-width: 100%; display: block; }
 .strip-item:hover .strip-icon { border-color: var(--pink); box-shadow: 0 0 18px rgba(255, 47, 168, 0.3); }
 .strip-item:last-child { border-right: 0; padding-right: 0; }
 .showcase-strip { width: 100%; background: linear-gradient(180deg, #dce6f5 0%, #c6d6ee 100%); border-bottom: 1px solid var(--line); overflow: hidden; }
-.showcase-grid { display: grid; grid-template-columns: repeat(5, 1fr); width: 100%; gap: 0; }
+.showcase-grid { display: grid; grid-template-columns: repeat(6, 1fr); width: 100%; gap: 0; }
 .showcase-card {
   display: flex;
   flex-direction: column;

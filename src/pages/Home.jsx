@@ -66,6 +66,7 @@ const SHOWCASE_ITEMS = [
   { name: "Press-Fit Drill Bushes", src: "/images/showcase/showcase-3.png" },
   { name: "Knurled Drill Bushes", src: "/images/showcase/showcase-4.png" },
   { name: "Renewable Drill Bushes", src: "/images/showcase/showcase-5.png" },
+  { name: "Slip-Fixed Renewable Bushes", src: "/images/showcase/showcase-6.png" },
 ];
 
 export default function Home() {
