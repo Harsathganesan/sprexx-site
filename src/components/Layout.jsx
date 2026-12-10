@@ -57,10 +57,18 @@ export default function Layout() {
   return (
     <>
       <header className="site-header">
-        <div className="container header-row">
+        <div className="header-row">
           <Logo />
-          <button className="menu-btn" onClick={() => setOpen(!open)} aria-label="Toggle menu">
-            {open ? "Close" : "Menu"}
+          <button className="menu-btn" onClick={() => setOpen(!open)} aria-label="Toggle menu" aria-expanded={open}>
+            {open ? (
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2.2" strokeLinecap="round">
+                <path d="M6 6l12 12M18 6L6 18" />
+              </svg>
+            ) : (
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2.2" strokeLinecap="round">
+                <path d="M4 7h16M4 12h16M4 17h16" />
+              </svg>
+            )}
           </button>
           <nav className={open ? "nav open" : "nav"}>
             {links.map(([to, label]) => (
@@ -68,10 +76,13 @@ export default function Layout() {
                 {label}
               </NavLink>
             ))}
-            <Link to="/contact" className="btn btn-sm" onClick={close}>
+            <Link to="/contact" className="btn btn-sm nav-mobile-cta" onClick={close}>
               Get a quote
             </Link>
           </nav>
+          <Link to="/contact" className="btn btn-sm header-cta" onClick={close}>
+            Get a quote
+          </Link>
         </div>
       </header>
       <main>
