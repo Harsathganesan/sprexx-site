@@ -240,11 +240,9 @@ a.card:hover { transform: translateY(-4px); border-color: var(--blue); box-shado
 .product-card-body h3 { margin: 0; font-size: 1.05rem; }
 .card p { color: var(--muted); margin: 0 0 12px; }
 .more { color: var(--blue); font-weight: 600; font-size: 0.85rem; white-space: nowrap; }
-.cta { text-align: center; background: var(--panel); border: 1px solid var(--line); border-radius: 16px; padding: 48px 20px; }
 
 .crumbs { color: var(--muted); font-size: 0.9rem; margin: 0 0 12px; }
 .crumbs a { color: var(--blue); }
-.photo-slot { margin: 24px 0; border: 2px dashed var(--line); border-radius: 12px; padding: 60px 20px; text-align: center; color: var(--muted); }
 .product-detail-section { padding: 28px 0 36px; }
 .detail-grid { display: grid; grid-template-columns: 0.85fr 1.15fr; gap: 32px; align-items: start; }
 .detail-media { background: #fff; border: 1px solid var(--line); border-radius: 12px; overflow: hidden; aspect-ratio: 4 / 3; }
@@ -447,7 +445,6 @@ a.card:hover { transform: translateY(-4px); border-color: var(--blue); box-shado
   .showcase-card:last-child { grid-column: auto; }
   .hero-grid, .about-grid, .op-grid, .contact-grid, .footer-grid, .detail-grid, .detail-meta { grid-template-columns: 1fr; }
   .btn-row { justify-content: center; }
-  .hero-img { margin: 0 auto; max-width: 420px; width: 100%; }
   .grid, .grid-4 { grid-template-columns: 1fr; }
   .product-card, .cap-card { width: 92%; max-width: 380px; margin-inline: auto; }
   .product-card-img, .cap-card-img, .product-detail-img { object-position: center; margin-inline: auto; }

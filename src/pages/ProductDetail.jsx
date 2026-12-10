@@ -1,6 +1,6 @@
 import { Link, useParams } from "react-router-dom";
 import Seo from "../components/Seo.jsx";
-import { PRODUCTS, SPEC_ROWS } from "../data.js";
+import { PRODUCTS } from "../data.js";
 
 export default function ProductDetail() {
   const { slug } = useParams();
@@ -43,7 +43,7 @@ export default function ProductDetail() {
                   <h2>Specifications</h2>
                   <table className="spec">
                     <tbody>
-                      {(p.specs || SPEC_ROWS).map(([k, v]) => (
+                      {p.specs.map(([k, v]) => (
                         <tr key={k}><th>{k}</th><td>{v}</td></tr>
                       ))}
                     </tbody>

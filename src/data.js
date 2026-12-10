@@ -207,20 +207,3 @@ export const JOB_WORK_PRODUCTS = [
 ];
 
 export const PRODUCTS = [...BUSHING_PRODUCTS, ...PIN_PRODUCTS, ...JOB_WORK_PRODUCTS];
-
-export const SERVICES = [
-  { title: "CNC turning", text: "Turned bodies, bores and heads held to drawing tolerances." },
-  { title: "Heat treatment", text: "Hardening for wear resistance. Confirm process and hardness range." },
-  { title: "Cylindrical and internal grinding", text: "Finish-ground OD and bore for fit and concentricity." },
-  { title: "Inspection", text: "Dimensional checks with micrometers, bore gauges and gauges to drawing." },
-];
-
-export const SPEC_ROWS = [
-  // TODO: confirm every value below against what you actually produce
-  ["Materials", "EN31 / EN8 / case-hardening steel, others on request"],
-  ["Hardness", "To be confirmed (HRC range)"],
-  ["Bore tolerance", "To be confirmed (for example H6 / H7)"],
-  ["Outside diameter fit", "To be confirmed (for example press-fit grade)"],
-  ["Bore sizes", "To be confirmed"],
-  ["Lead time", "To be confirmed"],
-];
