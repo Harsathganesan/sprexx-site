@@ -1243,12 +1243,6 @@ a.card:hover {
 
   .hero-badge {
     font-size: 0.84rem;
-    padding: 8px 14px;
-    justify-content: center;
-  }
-
-  .hero-badge {
-    font-size: 0.84rem;
     padding: 10px 14px;
     text-align: left;
   }
@@ -1353,31 +1347,20 @@ a.card:hover {
 
   .showcase-card.is-active {
     display: flex;
-    animation: showcase-slide-lr 0.45s cubic-bezier(0.22, 1, 0.36, 1);
+    animation: showcase-slide-rl 0.45s cubic-bezier(0.22, 1, 0.36, 1);
   }
 
-  @keyframes showcase-slide-lr {
+  @keyframes showcase-slide-rl {
     from {
       opacity: 0;
-      transform: translateX(-28px);
+      transform: translateX(28px);
     }
 
-    .showcase-card.is-active {
-      display: flex;
-      animation: showcase-slide-rl 0.45s cubic-bezier(0.22, 1, 0.36, 1);
+    to {
+      opacity: 1;
+      transform: translateX(0);
     }
-
-    @keyframes showcase-slide-rl {
-      from {
-        opacity: 0;
-        transform: translateX(28px);
-      }
-
-      to {
-        opacity: 1;
-        transform: translateX(0);
-      }
-    }
+  }
 
     .showcase-card:last-child {
       grid-column: auto;
