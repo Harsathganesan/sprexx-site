@@ -3,8 +3,8 @@ export const COMPANY = {
   tagline: "Precision. Every part. Every time.",
   city: "Avadi, Chennai, Tamil Nadu",
   // TODO: replace these placeholders with real details before launch
-  phone: "+91 81482 79159",
-  whatsapp: "918148279159",
+  phone: "+91 8122940403",
+  whatsapp: "918122940403",
   email: "sales@sprexx.com",
   address: "No: 5, 9th Street, Kamaraj Nagar, Avadi - 600071",
   gst: "GSTIN: to be added",
@@ -130,6 +130,23 @@ export const BUSHING_PRODUCTS = [
       ["Standards", "DIN / ISO / IS / Custom"],
     ],
   },
+  {
+    slug: "slotted-bush",
+    name: "Slotted Bush",
+    image: "/images/liner-bushes.jpg",
+    short: "Hardened slotted and locking bushes engineered for repeatable fixture alignment.",
+    body:
+      "Precision slotted bushes with anti-rotation slots and custom bore profiles, designed to locate and secure tooling elements accurately in jig plates.",
+    uses: ["Anti-rotation fixture locating", "Receiving renewable and slip bushes", "Long-life production jigs"],
+    specs: [
+      ["Type", "Slotted / Locking bush"],
+      ["Material", "EN31 / Case-Hardening Steel"],
+      ["Hardness", "60–64 HRC"],
+      ["Finish", "Black oxide / Precision ground"],
+      ["Features", "Locking slot & custom bore profile"],
+      ["Standards", "DIN 173 / IS 666 / Custom"],
+    ],
+  },
 ];
 
 export const PIN_PRODUCTS = [
@@ -173,7 +190,7 @@ export const JOB_WORK_PRODUCTS = [
   {
     slug: "grinding-operation",
     name: "Grinding Operation",
-    image: "/images/grinding-operation.jpg",
+    image: "/images/cylindrical-grinding-operation.jpg",
     short: "Precision internal, cylindrical, and surface grinding job works to tight tolerances.",
     body:
       "High-accuracy internal (ID) and cylindrical (OD) grinding job works for hardened sleeves, bushes, shafts, and precision tooling components.",

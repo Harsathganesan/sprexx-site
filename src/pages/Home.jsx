@@ -16,8 +16,8 @@ const TRUST_ITEMS = [
     ),
   },
   {
-    label: "High",
-    sub: "Accuracy",
+    label: "Precision",
+    sub: "Engineering",
     icon: (
       <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.8" strokeLinecap="round" strokeLinejoin="round">
         <circle cx="12" cy="12" r="9" />
@@ -37,7 +37,7 @@ const TRUST_ITEMS = [
     ),
   },
   {
-    label: "On-Time",
+    label: "Reliable",
     sub: "Delivery",
     icon: (
       <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.8" strokeLinecap="round" strokeLinejoin="round">
@@ -61,12 +61,15 @@ const TRUST_ITEMS = [
 ];
 
 const SHOWCASE_ITEMS = [
-  { name: "Headed Drill Bushes", src: "/images/showcase/showcase-1.png" },
-  { name: "Headless Drill Bushes", src: "/images/showcase/showcase-2.png" },
-  { name: "Press-Fit Drill Bushes", src: "/images/showcase/showcase-3.png" },
-  { name: "Knurled Drill Bushes", src: "/images/showcase/showcase-4.png" },
+  { name: "Head Press-Fit Drill Bushes", src: "/images/showcase/showcase-1.png" },
+  { name: "Press-Fit Drill Bushes", src: "/images/showcase/showcase-2.png" },
   { name: "Renewable Drill Bushes", src: "/images/showcase/showcase-5.png" },
   { name: "Slip-Fixed Renewable Bushes", src: "/images/showcase/showcase-6.png" },
+  { name: "Serrated Drill Bushes", src: "/images/showcase/showcase-4.png" },
+  { name: "Liner Bushes", src: "/images/showcase/showcase-7.png" },
+  { name: "Round and Diamond Locating Pins", src: "/images/showcase/showcase-8.png" },
+  { name: "DIN 179A Plain Drill Bushing", src: "/images/showcase/showcase-9.png" },
+  { name: "DIN 172A Headed Drill Bushing", src: "/images/showcase/showcase-10.png" },
 ];
 
 export default function Home() {
@@ -87,48 +90,51 @@ export default function Home() {
       />
       <div className="hero-viewport">
         <section id="home" className="hero">
-        <div className="hero-container">
-          <div className="hero-content">
-            <p className="eyebrow hero-eyebrow">Precision Engineering</p>
-            <h1 className="hero-title">
-              Precision Drill Bush &amp; Jig Bush Manufacturer in{" "}
-              <span className="hero-highlight">Chennai, India</span>
-            </h1>
+          <div className="hero-container">
+            <div className="hero-content">
+              <p className="eyebrow hero-eyebrow">Precision Engineering</p>
+              <h1 className="hero-title">
+                Precision Drill Bush &amp; Jig Bush Manufacturer in{" "}
+                <span className="hero-highlight">Chennai, India</span>
+              </h1>
 
-            <div className="hero-badge">
-              <span className="hero-badge-icon" aria-hidden="true">
-                <svg viewBox="0 0 24 24" fill="currentColor">
-                  <path d="M18 4h-2V2H8v2H6a2 2 0 0 0-2 2v2a4 4 0 0 0 3 3.87A6 6 0 0 0 11 15.9V19H8v2h8v-2h-3v-3.1a6 6 0 0 0 4-4.03A4 4 0 0 0 20 8V6a2 2 0 0 0-2-2zM6 8V6h2v4.82A2 2 0 0 1 6 8zm12 0a2 2 0 0 1-2 2.82V6h2v2z" />
-                </svg>
-              </span>
-              <span>
-                Led by <strong>15+ Years</strong> of Precision Engineering Experience
-              </span>
-            </div>
+              <div className="hero-badge">
+                <span className="hero-badge-icon" aria-hidden="true">
+                  <svg viewBox="0 0 24 24" fill="currentColor">
+                    <path d="M18 4h-2V2H8v2H6a2 2 0 0 0-2 2v2a4 4 0 0 0 3 3.87A6 6 0 0 0 11 15.9V19H8v2h8v-2h-3v-3.1a6 6 0 0 0 4-4.03A4 4 0 0 0 20 8V6a2 2 0 0 0-2-2zM6 8V6h2v4.82A2 2 0 0 1 6 8zm12 0a2 2 0 0 1-2 2.82V6h2v2z" />
+                  </svg>
+                </span>
+                <div className="hero-badge-text">
+                  <div className="hero-badge-title">
+                    <strong>15+ YEARS</strong> OF PRECISION ENGINEERING EXPERTISE
+                  </div>
+                  <p className="hero-badge-sub">
+                    Our manufacturing leadership brings over 15 years of hands-on industry
+                    experience in precision engineering and tooling components.
+                  </p>
+                </div>
+              </div>
 
-            <div className="hero-copy">
-              <p>
-                Bringing over 15 years of precision engineering expertise to the manufacture of
-                high-quality drill bushes, jig bushes and custom tooling components.
+              <div className="hero-copy">
+                <p>
+                  SPREXX Manufacturing specialises in precision drill bushes, jig bushes and custom
+                  tooling components, manufactured to customer drawings and specifications. From
+                  standard configurations to customised solutions, we focus on dimensional accuracy,
+                  consistent quality and reliable delivery.
+                </p>
+              </div>
+
+              <p className="hero-tagline">
+                precision. <span>Every part. Every time.</span>
               </p>
-              <p>
-                From standard configurations to custom-engineered solutions, we focus on dimensional
-                accuracy, consistent quality and dependable delivery – manufactured to your drawings
-                and specifications.
-              </p>
-            </div>
 
-            <p className="hero-tagline">
-              precision. <span>Every part. Every time.</span>
-            </p>
-
-            <div className="btn-row">
-              <Link to="/contact" className="btn">REQUEST A QUOTE</Link>
-              <Link to="/products" className="btn btn-outline-neon">EXPLORE OUR PRODUCTS →</Link>
+              <div className="btn-row">
+                <Link to="/contact" className="btn">REQUEST A QUOTE →</Link>
+                <Link to="/products" className="btn btn-outline-neon">EXPLORE OUR PRODUCTS →</Link>
+              </div>
             </div>
           </div>
-        </div>
-      </section>
+        </section>
 
         <section className="strip">
           <div className="hero-container strip-grid">
@@ -145,24 +151,24 @@ export default function Home() {
         </section>
       </div>
 
-        <section className="showcase-strip">
-          <div className="showcase-grid">
-            {SHOWCASE_ITEMS.map((item, idx) => (
-              <Link
-                key={item.name}
-                to="/products"
-                className={`showcase-card${idx === activeSlide ? " is-active" : ""}`}
-              >
-                <div className="showcase-media">
-                  <img src={item.src} alt={item.name} className="showcase-img" />
-                </div>
-                <span className="showcase-label">
-                  <span className="showcase-label-text">{item.name}</span>
-                </span>
-              </Link>
-            ))}
-          </div>
-        </section>
+      <section className="showcase-strip">
+        <div className="showcase-grid">
+          {SHOWCASE_ITEMS.map((item, idx) => (
+            <Link
+              key={item.name}
+              to="/products"
+              className={`showcase-card${idx === activeSlide ? " is-active" : ""}`}
+            >
+              <div className="showcase-media">
+                <img src={item.src} alt={item.name} className="showcase-img" />
+              </div>
+              <span className="showcase-label">
+                <span className="showcase-label-text">{item.name}</span>
+              </span>
+            </Link>
+          ))}
+        </div>
+      </section>
 
       <ProductsSection />
       <OperationsSection />
