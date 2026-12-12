@@ -153,20 +153,23 @@ export default function Home() {
 
       <section className="showcase-strip">
         <div className="showcase-grid">
-          {SHOWCASE_ITEMS.map((item, idx) => (
-            <Link
-              key={item.name}
-              to="/products"
-              className={`showcase-card${idx === activeSlide ? " is-active" : ""}`}
-            >
-              <div className="showcase-media">
-                <img src={item.src} alt={item.name} className="showcase-img" />
-              </div>
-              <span className="showcase-label">
-                <span className="showcase-label-text">{item.name}</span>
-              </span>
-            </Link>
-          ))}
+          {[...SHOWCASE_ITEMS, ...SHOWCASE_ITEMS].map((item, idx) => {
+            const isDup = idx >= SHOWCASE_ITEMS.length;
+            return (
+              <Link
+                key={`${item.name}-${idx}`}
+                to="/products"
+                className={`showcase-card${!isDup && idx === activeSlide ? " is-active" : ""}${isDup ? " showcase-dup" : ""}`}
+              >
+                <div className="showcase-media">
+                  <img src={item.src} alt={item.name} className="showcase-img" />
+                </div>
+                <span className="showcase-label">
+                  <span className="showcase-label-text">{item.name}</span>
+                </span>
+              </Link>
+            );
+          })}
         </div>
       </section>
 

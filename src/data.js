@@ -168,6 +168,23 @@ export const PIN_PRODUCTS = [
     ],
   },
   {
+    slug: "l-and-t-pins",
+    name: "L and T Pins",
+    image: "/images/t-pins.jpg",
+    short: "Hardened T-handle and L-handle locating pins with locking screws for quick fixture clamping.",
+    body:
+      "Precision-ground T-pins and L-pins with ergonomic handles and locking screws for rapid manual alignment, indexing, and positive positioning in jigs and fixtures.",
+    uses: ["Quick-release fixture locating", "Welding & assembly jigs", "Manual indexing & alignment"],
+    specs: [
+      ["Type", "T-handle / L-handle locating pins"],
+      ["Material", "EN31 / Alloy Steel"],
+      ["Hardness", "58–62 HRC"],
+      ["Finish", "Black oxide / Precision ground"],
+      ["Features", "Ergonomic handle & locking screw"],
+      ["Application", "Jigs, fixtures & indexing tooling"],
+    ],
+  },
+  {
     slug: "locating-pins",
     name: "Locating Pins",
     image: "/images/locating-pins.jpg",
